@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F766E">
+  <title>Expiry Tracker</title>
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="list-view">
+    <h1>Expiring soon</h1>
+    <p id="summary"></p>
+    <ul id="batch-list"></ul>
+  </main>
+
+  <section id="add-view" hidden>
+    <h1>Add stock</h1>
+    <form id="add-form">
+      <button type="button" id="scan-btn">Scan barcode</button>
+
+      <label for="barcode">Barcode</label>
+      <input id="barcode" inputmode="numeric">
+
+      <label for="name">Product name</label>
+      <input id="name" required>
+
+      <label for="expiry">Expiry date</label>
+      <input id="expiry" type="date" required>
+
+      <label for="qty">Quantity</label>
+      <input id="qty" type="number" min="1" required>
+
+      <label for="batch">Batch number (optional)</label>
+      <input id="batch">
+
+      <button type="submit">Save batch</button>
+    </form>
+  </section>
+    <div id="scanner" hidden>
+    <video id="video" playsinline muted></video>
+    <p id="scan-help">Point the camera at the barcode</p>
+    <button type="button" id="scan-cancel">Cancel</button>
+  </div>
+
+  <nav>
+    <button id="nav-stock">Stock</button>
+    <button id="nav-add">Add stock</button>
+  </nav>
+      <script src="dexie.min.js"></script>
+  <script src="zxing.min.js"></script>
+  <script src="db.js"></script>
+  <script src="scanner.js"></script>
+  <script src="app.js"></script>
+</body>
+</html> 

@@ -1,0 +1,168 @@
+:root {
+  --teal: #0F766E;
+  --ink: #12302B;
+  --muted: #4A625D;
+  --bg: #F6F8F7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px 20px 96px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+h1 {
+  margin: 16px 0 4px;
+  font-size: 28px;
+}
+
+#summary {
+  margin: 0 0 16px;
+  color: var(--muted);
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.batch {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+
+.batch-name {
+  font-weight: 600;
+}
+
+.batch-info {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.red   { background: #FEE4E2; color: #B42318; }
+.amber { background: #FEF0C7; color: #93370D; }
+.green { background: #DCFAE6; color: #067647; }
+
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin: 16px 0 6px;
+}
+
+input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid #9DB3AE;
+  border-radius: 12px;
+  font-size: 16px;
+  background: #fff;
+  color: var(--ink);
+}
+
+button {
+  min-height: 48px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--teal);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: inherit;
+}
+
+#scan-btn {
+  width: 100%;
+  background: #fff;
+  color: var(--teal);
+  border: 2px solid var(--teal);
+}
+
+#add-form button[type="submit"] {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 24px;
+}
+
+nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  gap: 12px;
+  padding: 12px 20px;
+  background: #fff;
+  border-top: 1px solid #D5E0DD;
+}
+
+nav button {
+  flex: 1;
+  background: none;
+  color: var(--muted);
+}
+
+nav button.active {
+  color: var(--teal);
+  font-weight: 700;
+}
+#scanner {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: #0B1F1C;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+#video {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 16px;
+  background: #000;
+}
+
+#scan-help {
+  color: #D1E7E3;
+  margin: 0;
+  text-align: center;
+}
+
+#scan-cancel {
+  background: #fff;
+  color: var(--teal);
+}
